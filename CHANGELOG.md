@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - Unreleased
+
+### Security
+- Require `langsmith>=0.16.11` so orjson is no longer installed. orjson has unpatched critical vulnerabilities; newer langsmith uses meteorjson, the patched fork (VULN-6326).
+
+### Changed
+- **BREAKING**: Dropped Python 3.10 support (minimum is now Python 3.11), as `langsmith>=0.16.11` requires Python `>=3.11`. Python 3.10 reached end-of-life in October 2026. On Python 3.10, pip keeps resolving to 1.0.0, which still installs orjson; upgrade to Python 3.11+ to get this fix.
+
 ## [1.0.0] - 2026-08-14
 
 ### Changed

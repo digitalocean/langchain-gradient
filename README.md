@@ -14,7 +14,7 @@ This package contains the LangChain integration with DigitalOcean Gradient Serve
 
 ## Installation
 
-Requires Python 3.11 or newer. As of 1.1.0, Python 3.10 is no longer supported (see [CHANGELOG](CHANGELOG.md#110---unreleased)).
+Requires Python 3.11 or newer. As of 1.1.0, Python 3.10 is no longer supported (see [CHANGELOG](CHANGELOG.md#110---2026-12-18)).
 
 ```bash
 pip install -U langchain-gradient

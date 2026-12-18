@@ -1,0 +1,12 @@
+name: dependency-guard
+on: [push, pull_request]
+jobs:
+  no-orjson:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if orjson is in poetry.lock (VULN-6326)
+        run: |
+          if grep -q '^name = "orjson"' poetry.lock; then
+            echo "orjson found in poetry.lock. See VULN-6326."; exit 1
+          fi
